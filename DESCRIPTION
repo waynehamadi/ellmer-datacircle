@@ -1,0 +1,23 @@
+Package: ellmer.datacircle
+Title: Datacircle Tools for 'ellmer'
+Version: 0.1.0
+Authors@R: person("Wayne", "Hamadi", email = "wayne@datacircle.dev", role = c("aut", "cre"))
+Description: Four 'ellmer' tools on Datacircle's open API
+    <https://api.datacircle.dev/v1>: every GTM API, who is best for each,
+    plan search and a provider. Find the best GTM APIs. We benchmark all the
+    GTM APIs and we put the results on our website <https://datacircle.dev>.
+    No key and no account.
+License: MIT + file LICENSE
+URL: https://datacircle.dev, https://github.com/waynehamadi/ellmer-datacircle
+BugReports: https://github.com/waynehamadi/ellmer-datacircle/issues
+Depends: R (>= 4.1)
+Imports:
+    ellmer (>= 0.3.0),
+    httr2 (>= 1.0.0),
+    jsonlite
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.0
